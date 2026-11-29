@@ -10,3 +10,10 @@ This project demonstrates a binary classification neural network built with Tens
 1. Open the 'mRNA_Dzhaparalieva.ipynb' file in this repository.
 2. Upload or open the notebook in Google Colab
 3. In the top menu, click **Runtime**-**Run all** to execute the code and view the model's predictions and confusion matrix.
+
+
+
+
+
+
+Updated for Module 5 Assignment
