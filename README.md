@@ -6,4 +6,7 @@ This project demonstrates a binary classification neural network built with Tens
 * How to split data into training and testing sets and normalize features using **Scikit-learn** ('train_test_split' and 'StandardScaler').
 * How to build, compile, and train a neural network model using **TensorFlow/Keras** ('Sequential' and 'Dense' layers).
 * How to evaluate model accuracy and visualize classification results with a confusion matrix using **Matplotlib**.
-  
+## How to Run the Code
+1. Open the 'mRNA_Dzhaparalieva.ipynb' file in this repository.
+2. Upload or open the notebook in Google Colab
+3. In the top menu, click **Runtime**-**Run all** to execute the code and view the model's predictions and confusion matrix.
